@@ -1,0 +1,72 @@
+## Current Scenario Analysis
+
+Missing last year's sales target as a multi-marketplace e-commerce startup typically points to operational leaks across listings, inventory, and ad spend rather than a single macro failure. Because exact sales numbers, marketplace names, margin figures, and SKU counts are not provided in the prompt, the analysis below separates **verified facts from the prompt** from **assumptions to verify** before executing next year's plan.
+
+### Verified Facts vs. Assumptions to Verify
+
+* **Verified facts:** The company operates as an e-commerce startup, sells across multiple online marketplaces, fulfills orders via online delivery, and missed last year's sales target.
+* **Assumptions to verify:**
+* *Catalog & SKU mix:* Assumed a small-to-mid-sized SKU count with uneven velocity across items.
+* *Channel economics:* Assumed commission structures, ad spend, shipping fees, and return rates vary by marketplace.
+* *Inventory & fulfillment:* Assumed occasional stockouts on top sellers or slow-moving stock tying up working capital, plus delivery delays affecting marketplace ratings.
+* *Conversion funnel:* Assumed traffic reaches product pages without converting at target rates due to pricing, reviews, or listing clarity.
+
+
+
+### Likely Root Causes of the Target Miss
+
+1. **Spread-thin marketplace effort:** Treating every marketplace identically instead of concentrating stock and ad budget on highest-converting channels.
+2. **Stockouts on winners & slow-moving stock:** Running out of fast-moving items stops sales immediately, while slow SKUs lock up cash and storage space.
+3. **Unprofitable or unsegmented ad spend:** Paying for clicks on low-margin or low-converting SKUs reduces net contribution even when gross traffic looks healthy.
+4. **Listing & delivery friction:** Weak product titles/images, thin review counts, or late dispatches hurt search ranking and buyer conversion.
+
+---
+
+## Next Year's Sales Strategy
+
+### 1. Audit & Prioritize Channels and SKUs (Weeks 1–2)
+
+* Pull last year's order, return, ad spend, fee, and inventory data per marketplace and per SKU.
+* Rank marketplaces by **net contribution** (revenue minus marketplace commissions, shipping/fulfillment fees, returns, and ad spend), not gross sales alone.
+* Tag every SKU into clear tiers:
+* **Core winners:** High demand and healthy margin—protect stock and visibility first.
+* **Growth candidates:** Solid margin or strong niche fit—test targeted promotion.
+* **Tail / slow movers:** Low velocity or thin margin—clear via bundles or discounts and stop new production/restock until proven.
+
+
+
+### 2. Align Inventory & Delivery Reliability (Ongoing)
+
+* Set reorder points for core winners using recent sales velocity plus supplier and fulfillment lead time so top items do not go dark during peak days.
+* Track dispatch speed, cancellation rates, and return reasons weekly; fix root causes (such as wrong sizing/specs or packaging damage) before scaling ad spend on affected SKUs.
+* Keep fulfillment rules realistic based on current warehouse/courier capacity so promised delivery dates are met consistently.
+
+### 3. Fix Conversion Before Scaling Traffic (Weeks 2–4)
+
+* Audit top product pages on each marketplace: clear main and secondary images, scannable bullet points answering top buyer questions, transparent dimensions/specs, and accurate pricing.
+* Focus promotional pushes and review-building efforts on high-converting SKUs first rather than buying cold traffic for unoptimized listings.
+
+### 4. Run Disciplined Marketplace Promotions & Ads (Monthly Cadence)
+
+* Allocate marketplace ads and deal placements primarily to core winners and growth candidates with positive unit economics.
+* Pair targeted campaigns with marketplace event calendars (festive sales, payday windows, category events) using pre-committed stock.
+* Cap or pause ad spend on SKUs that generate clicks without orders or lose money after fees and returns.
+
+### 5. Weekly Sales Operating Rhythm
+
+| Cadence | Focus | Key Metrics to Review |
+| --- | --- | --- |
+| **Daily** | Order flow, stock alerts, dispatch SLA | Orders received, stockouts on top SKUs, on-time dispatch % |
+| **Weekly** | Channel & SKU performance, ad efficiency | Net sales by marketplace, conversion rate, return %, ad spend vs. sales |
+| **Monthly** | Target tracking, inventory reallocation, promo plan | Progress vs. monthly target, slow-mover clearance, upcoming campaign calendar |
+
+---
+
+## First 30-Day Execution Plan
+
+| Week | Action | Deliverable |
+| --- | --- | --- |
+| **Week 1** | Export last year's marketplace sales, returns, fees, ads, and current stock | Channel & SKU performance baseline sheet |
+| **Week 2** | Classify SKUs into tiers; set reorder alerts and fix top listing gaps | Prioritized SKU list + updated top product pages |
+| **Week 3** | Reallocate ad budget and stock toward top channels/winners; pause bleeding SKUs | Lean weekly ad & promo plan |
+| **Week 4** | Review first three weeks' run rate, delivery metrics, and monthly target gap | Monthly sales review & next-month target split |
